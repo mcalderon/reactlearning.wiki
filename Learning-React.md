@@ -7,3 +7,19 @@ ReactJS es una librería creada por Facebook para uso interno liberado en el 201
 * El virtual DOM es un algoritmo que tiene internamente y permite detectar cambios en la interfaz, tiene mayor rendimientos al aplicar los cambios únicamente donde se presentan y no tener que renderizar el HTML una y otra vez y solo se adapta al nuevo estado
 * JSX es una extension que facilita el crear componentes al permitir crear etiquetas como HTML en javascript, ayuda a crear componentes mas rápido y dar mantenimiento mas eficaz
 * Programación funcional y estructuras de datos inmutables
+
+**Virtual DOM**
+* Representa todos los elementos de la UI en una representación en JavaScript
+* Todos los componentes deben de iniciar en mayúscula y todos los elementos nativos de HTML en minúscula
+* El virtual DOM utiliza un algoritmo de diferencias para calcular lo que tiene ahora con lo nuevo a venir.
+* En la diferenciación, si detecta que el nodo es diferente sin importar si el contenido es igual, el nodo entero es reemplazado
+* Los componentes pueden tener un estado
+
+**JSX**
+* Extension a javascript que nos permite usar HTML
+
+** Creación de componentes**
+* Separamos la UI por componentes o separación de responsabilidades
+* Pueden haber componentes puros, esto es que devuelve un componente que no depende de entes externos
+* Un componente se puede crear mediante una clase que extienda de React.Component, donde el único método obligatorio es el método `render`. Cuando en la clase usamos el constructor, este recibe por parámetro los props los cuales deben ser enviados al padre por medio del `super`.
+* Un componente también puede ser creado mediante una clase que extienda de React.PureComponent, el cual da la ventaja de rendimiento ya que valida si el estado y los props han cambiado y de usarse seria mejor en el nodo hoja en el árbol de elementos, ya que si dentro tiene un componente creado con Component cabe la posibilidad que este no sea actualizado
