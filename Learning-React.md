@@ -27,7 +27,17 @@ ReactJS es una librería creada por Facebook para uso interno liberado en el 201
 ## Ciclo de vida del componente
 
 **Montado**
+* constructor -> recibe los props y define el estado
+* componentWillMount -> no hay DOM inicializado aun, no se deben hacer peticiones async
+* render -> se dibuja el DOM
+* componentDidMount -> ya el DOM esta montado, se pueden hacer peticiones async
 
-**Actulización**
+**Actualización**
+* componentWillReceiveProps -> recibe los próximos props
+* shouldComponentUpdate -> recibe los próximos props y state, devuelve boolean si el componente debe actualizar
+* componentWillUpdate -> recibe los próximos props y state
+* render -> actualiza el componente
+* componentDidUpdate -> recibe el estado anterior
 
 **Desmontado**
+* componentWillUnmount -> se ejecuta antes de que el elemento se borre de la UI puede usarse para limpiar eventos o elementos
