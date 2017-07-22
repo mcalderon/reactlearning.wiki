@@ -18,8 +18,10 @@ ReactJS es una librería creada por Facebook para uso interno liberado en el 201
 **JSX**
 * Extension a javascript que nos permite usar HTML
 
-** Creación de componentes**
+**Creación de componentes**
 * Separamos la UI por componentes o separación de responsabilidades
 * Pueden haber componentes puros, esto es que devuelve un componente que no depende de entes externos
 * Un componente se puede crear mediante una clase que extienda de React.Component, donde el único método obligatorio es el método `render`. Cuando en la clase usamos el constructor, este recibe por parámetro los props los cuales deben ser enviados al padre por medio del `super`.
 * Un componente también puede ser creado mediante una clase que extienda de React.PureComponent, el cual da la ventaja de rendimiento ya que valida si el estado y los props han cambiado y de usarse seria mejor en el nodo hoja en el árbol de elementos, ya que si dentro tiene un componente creado con Component cabe la posibilidad que este no sea actualizado
+
+**Ciclo de vida del componente**
